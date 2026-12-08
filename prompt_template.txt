@@ -1,2 +1,2 @@
 prompt_template.txt
-Summarize the following text in 3 bullet points:
+Summarize the following text in 3 bullet points:keep the tone clear and concise.
